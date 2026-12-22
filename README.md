@@ -14,7 +14,7 @@ update --extensions` reconciles to the latest `main`).
 ## Install (per machine)
 
 ```bash
-pi install ssh://git@github.com/crustyrustacean/pi-extensions.git@main
+pi install https://github.com/crustyrustacean/pi-extensions
 ```
 
 This adds the package to `~/.pi/agent/settings.json` and clones it to
